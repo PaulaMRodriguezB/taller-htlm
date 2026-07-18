@@ -1,0 +1,142 @@
+
+:root {
+    --rosa-bebe: #f5ecf56b;      
+    --amarillo-pastel: #fffab08e; 
+    --blanco-sucio: #fcffedf6;    
+    --borde-gris-oscuro: #3f3c3c; 
+}
+
+
+* {
+    box-sizing: border-box; 
+}
+
+body {
+    margin: 0;
+    height: 100vh; 
+    
+    background: linear-gradient(189deg, var(--amarillo-pastel), var(--rosa-bebe)); 
+    
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    
+    font-family: 'Comic Sans MS', 'Comic-sans', sans-serif;
+}
+
+.carnet-vertical {
+    width: 350px;
+    height: 450px; 
+    
+    background-color: var(--blanco-sucio);
+    border: 5px solid var(--borde-gris-oscuro); 
+    border-radius: 12px;                  
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    
+    position: relative; 
+    overflow: hidden; 
+}
+
+.texto-vertical {
+    position: relative;
+    left: 15px;       
+    top: 300px;       
+    transform: rotate(-90deg); 
+    transform-origin: left top; 
+    
+    width: 250px;     
+    font-size:  13px;
+    font-weight: 600;
+    color: var(--borde-gris-oscuro);   
+    letter-spacing: 3px;
+    text-align: left;
+    white-space: nowrap; 
+}
+
+.informacion {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin-top: 220px; 
+    width: 100%;
+}
+
+.nombre {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2D3748;
+    margin: 0;
+    margin-bottom: 12px; 
+    text-align: center; 
+    width: 100%;
+}
+ .bloque-datos {
+    display: flex;
+    justify-content: flex-start; 
+    align-items: center;     
+    width: 100%;
+    
+    padding-left: 75px;      
+}
+
+.lista-filas {
+    display: flex;
+    flex-direction: column;
+    gap: 8px; 
+}
+
+
+.fila-dato {
+    display: flex;
+    align-items: center; 
+    gap: 12px;           
+}
+
+
+.fila-dato i {
+    font-size: 15px;
+    width: 20px;         
+    text-align: center;
+}
+
+
+.icono-espacio {
+   +  font-size: 15px;
+    width: 20px;         
+    text-align: center;
+}
+
+.dato {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #4A5568; 
+    margin: 0;
+    text-align: left; 
+}
+
+.slogan {
+    font-size: 12px;
+    font-style: italic;
+    font-weight: 600;
+    color: #A3f3c3c;
+    margin: 0;
+    margin-top: 15px; 
+    letter-spacing: 0.5px;
+    text-align: center; 
+
+
+    
+}
+
+.foto-perfil {
+    position: absolute;
+    top: 30px;          
+    left: 50%;          
+    transform: translateX(-50%); 
+    
+    width: 130px;       
+    height: 165px;      
+    
+    object-fit: cover;  
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+}
